@@ -1,7 +1,8 @@
 window.NIVARA_SITE = {
-  repoUrl: "https://github.com/agrdev85/nivara-web/releases/tag/v1.0",
-  releasesUrl: "https://github.com/agrdev85/nivara-web/releases/tag/v1.0",
-  downloadUrl: "https://github.com/agrdev85/nivara-web/releases/download/v1.0/NivaraOS-1.0-amd64-amd64.hybrid.iso",
+  repoUrl: "https://github.com/agrdev85/nivara-web/releases/latest",
+  releasesUrl: "https://github.com/agrdev85/nivara-web/releases/latest",
+  downloadUrl: "https://huggingface.co/agrdev85/nivara-os-iso/resolve/main/NivaraOS-1.0-amd64-amd64.hybrid.iso",
+  sha256Url: "https://github.com/agrdev85/nivara-web/releases/download/v1.0/NivaraOS-1.0-amd64-amd64.hybrid.iso.sha256",
   issuesUrl: "https://github.com/agrdev85/NivaraOS/issues",
   siteUrl: "https://agrdev85.github.io/NivaraOS/",
   donateUrl: "https://agrdev85.github.io/-aurora-web/#donar",

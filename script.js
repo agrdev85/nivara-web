@@ -7,6 +7,7 @@
     repo: cfg.repoUrl,
     releases: cfg.releasesUrl,
     download: cfg.downloadUrl || cfg.releasesUrl,
+    sha256: cfg.sha256Url || cfg.releasesUrl,
     issues: cfg.issuesUrl,
     site: cfg.siteUrl,
     license: cfg.licenseUrl,
@@ -17,6 +18,11 @@
     const url = linkMap[el.dataset.link];
     if (url) {
       el.setAttribute("href", url);
+    }
+    if (el.dataset.link === "download") {
+      el.setAttribute("download", "");
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener");
     }
   });
 
